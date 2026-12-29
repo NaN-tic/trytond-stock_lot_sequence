@@ -59,6 +59,22 @@ class CategoryCompany(ModelSQL, CompanyValueMixin):
             backend.TableHandler.table_rename('product_category_company', cls._table)
         super().__register__(module_name)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.category:
+            parts.append(self.category.rec_name)
+        if self.lot_sequence:
+            parts.append(self.lot_sequence.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('category.rec_name', *clause[1:]),
+            ('lot_sequence.rec_name', *clause[1:]),
+            ]
+
 
 class Category(CompanyMultiValueMixin, metaclass=PoolMeta):
     __name__ = 'product.category'
