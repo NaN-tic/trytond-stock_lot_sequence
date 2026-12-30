@@ -65,3 +65,19 @@ msgstr "Lote"
 msgctxt "model:stock.configuration.company,name:"
 msgid "Stock Company Configuration"
 msgstr "Configuración de estoc por empresa"
+
+msgctxt "field:product.category,lot_sequences:"
+msgid "Lot Sequences"
+msgstr "Secuencias de lotes"
+
+msgctxt "field:product.category.lot_sequence,category:"
+msgid "Category"
+msgstr "Categoría"
+
+msgctxt "field:product.category.lot_sequence,lot_sequence:"
+msgid "Lot Sequence"
+msgstr "Secuencia de lotes"
+
+msgctxt "model:product.category.lot_sequence,string:"
+msgid "Product Category Lot Sequence"
+msgstr "Secuencia de lotes por categoría de producto"
