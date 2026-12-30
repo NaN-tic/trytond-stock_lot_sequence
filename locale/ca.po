@@ -4,23 +4,23 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 
 msgctxt "field:product.category,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:product.category.company,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:product.template,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:product.template.company,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:stock.configuration,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:stock.configuration.company,company:"
 msgid "Company"
@@ -40,7 +40,7 @@ msgstr "ID"
 
 msgctxt "field:stock.configuration.company,lot_sequence:"
 msgid "Lot Sequence"
-msgstr "Seqüencia lots"
+msgstr "Seqüència de lots"
 
 msgctxt "field:stock.configuration.company,rec_name:"
 msgid "Name"
@@ -65,3 +65,19 @@ msgstr "Lot"
 msgctxt "model:stock.configuration.company,name:"
 msgid "Stock Company Configuration"
 msgstr "Configuració d'estoc per empresa"
+
+msgctxt "field:product.category,lot_sequences:"
+msgid "Lot Sequences"
+msgstr "Seqüències de lots"
+
+msgctxt "field:product.category.lot_sequence,category:"
+msgid "Category"
+msgstr "Categoria"
+
+msgctxt "field:product.category.lot_sequence,lot_sequence:"
+msgid "Lot Sequence"
+msgstr "Seqüència de lots"
+
+msgctxt "model:product.category.lot_sequence,string:"
+msgid "Product Category Lot Sequence"
+msgstr "Seqüència de lots per categoria de producte"
